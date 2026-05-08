@@ -1,0 +1,19 @@
+{
+  "name": "helius-blockchain",
+  "version": "1.0.0",
+  "description": "Helius Network — Proof-of-Impact Blockchain on Solana",
+  "scripts": {
+    "build":         "anchor build",
+    "deploy:devnet": "anchor deploy --provider.cluster devnet",
+    "run:deploy":    "ts-node scripts/deploy.ts"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.1",
+    "@solana/spl-token": "^0.4.6",
+    "@solana/web3.js":   "^1.95.3"
+  },
+  "devDependencies": {
+    "ts-node":    "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

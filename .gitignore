@@ -1,0 +1,24 @@
+# Solana keypairs — NEVER commit these
+target/deploy/*.json
+~/.config/solana/
+
+# Build artifacts
+target/
+
+# Node
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
+.env*.local
+
+# macOS
+.DS_Store
+
+# Anchor
+.anchor/
+
+# Logs
+*.log

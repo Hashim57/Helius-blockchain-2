@@ -1,0 +1,11 @@
+{
+  "name": "Helius Network PoI Program",
+  "project_url": "https://heliusnetwork.app",
+  "contacts": [
+    "email:hashim@heliusnetwork.app"
+  ],
+  "policy": "https://heliusnetwork.app/security",
+  "preferred_languages": ["en"],
+  "source_code": "https://github.com/Hashim57/Helius-chain",
+  "auditors": "None"
+}
